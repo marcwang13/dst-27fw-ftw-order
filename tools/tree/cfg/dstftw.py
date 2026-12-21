@@ -6,7 +6,7 @@ SALES_BRAND='DESCENTE'; SALES_CHAINS=('直營','動力','雷根')
 def SALES_LINE(mc,cd):
     if mc!='FTW': return None
     return {'R':'跑鞋','L':'休閒鞋','H':'休閒鞋'}.get(cd[5:6] if len(cd)>5 else '','其他（過季鞋款）')
-FOOT='資料來源：DESCENTE 27FW 鞋類訂貨系統，2026/12 版。品類銷售佔比＝WHL 系統直營門市＋經銷（動力、雷根）2025/12–2026/11。建議售價＝台灣建議售價（NTD）。角色標籤為艾盟仕內部判斷，供選貨參考。'
+FOOT='資料來源：DESCENTE 27FW 鞋類訂貨系統，2026/12 版。品類銷售佔比＝WHL 系統專賣店2025/12–2026/11。建議售價＝台灣建議售價（NTD）。角色標籤為艾盟仕內部判斷，供選貨參考。'
 def series(x): return 'SEASONAL '+x['sheet'] if x['theme']=='SEASONAL' else x['theme']
 def intro(name,v): return ''
 SH=lambda s:(lambda x:x['sheet']==s)
