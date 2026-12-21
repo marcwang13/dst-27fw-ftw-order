@@ -20,6 +20,6 @@ P={
 'EASY':dict(role='入門走量',pos='好穿脫、價位親民的日常跑鞋。',intro='ZEROMOTION 好穿脫日常跑鞋，延續款。'),
 'CHRON':dict(role='主力',pos='休閒鞋佔去年鞋款銷售近 5 成，CHRON 復刻是生活鞋主力。',intro='DESCENTE CHRON 經典復刻跑鞋與懶人鞋，延續款。'),
 'SN':dict(role='長銷基本',pos='日常球場鞋，色多好搭。',intro='SN 日常球場休閒鞋，延續款。'),
-'SEASONAL 休閒鞋':dict(role='新品',pos='季節新款休閒鞋，建議少量試單。',intro='季節新款休閒鞋。'),
+'SEASONAL 休閒鞋':dict(role='新品',pos='季節新款休閒鞋，女款新配色。',intro='季節新款休閒鞋。'),
 'SEASONAL 拖鞋':dict(role='加購小物',pos='拖鞋佔去年鞋款銷售約 1 成，加購款。',intro='緩震拖鞋，延續款。'),
 }
